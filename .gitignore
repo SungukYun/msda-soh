@@ -1,0 +1,7 @@
+/data/
+/runs/
+/outputs/
+/.venv*/
+__pycache__/
+*.py[cod]
+*.pt

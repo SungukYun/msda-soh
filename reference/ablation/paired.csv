@@ -1,0 +1,4 @@
+target,reference,comparator,rmse_difference,ours_wins_by_run,pairs,ours_wins_by_battery,batteries,two_sided_battery_sign_flip_p
+C1,ours,equal,-0.048049901023043975,19,20,4,4,0.125
+C1,ours,no_alignment,-0.08669333287993529,20,20,4,4,0.125
+C1,ours,no_domain,-0.013895484879255043,18,20,4,4,0.125
